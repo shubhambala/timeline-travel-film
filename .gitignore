@@ -1,0 +1,23 @@
+# Private: your trips and location history
+private/
+hide.json
+build/
+out/
+*imeline*.json
+location-history.json
+Records.json
+*.gpx
+*.kml
+*.kmz
+*.fit
+# Media you may not have the rights to share
+*.mp3
+*.wav
+*.m4a
+*.mp4
+# Python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
